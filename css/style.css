@@ -1,0 +1,194 @@
+:root{
+    --font-color-sec:rgb(150, 152, 166);
+}
+body{
+    font-family: "Public Sans", sans-serif;;
+}
+/* ~ navbar */
+nav button{
+    border-color: transparent;
+    background: linear-gradient(21deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%);
+}
+nav button:hover{
+    background: linear-gradient(20deg, rgb(53, 152, 192) 0%, rgb(103, 235, 158) 50%);
+}
+nav.navbar div.container ul.navbar-nav li{
+  position: relative;
+}
+nav.navbar div.container ul.navbar-nav li a{
+  font-weight: 600;
+  font-size: 1rem;
+}
+nav.navbar div.container ul.navbar-nav li a::after{
+  content: "";
+  position: absolute;
+  height: 3px;
+  bottom: -6px;
+  left: 0;
+  width: 0;
+  transform: translateX(-50%);
+  background: linear-gradient(21deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%);
+  -webkit-transform: translateX(-50%);
+  -moz-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  -o-transform: translateX(-50%);
+}
+nav.navbar div.container ul.navbar-nav li a:hover::after{
+  transition: ease-in-out 0.3s;
+  -webkit-transition: ease-in-out 0.3s;
+  -moz-transition: ease-in-out 0.3s;
+  -ms-transition: ease-in-out 0.3s;
+  -o-transition: ease-in-out 0.3s;
+  width: 80%;
+  left: 50%;
+}
+/* ~ landing */
+.landing{
+    background-color: #FAFAFA;
+    position: relative;
+}
+.landing .text{
+    position: relative;
+    left: -400px;
+}
+.landing h1{
+    font-weight: 400;
+    padding-block: 15px;
+}
+.landing p{
+    color: var(--font-color-sec);
+}
+.landing button{
+    border-color: transparent;
+    background: linear-gradient(21deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%);
+}
+.landing button:hover{
+    background: linear-gradient(20deg, rgb(53, 152, 192) 0%, rgb(103, 235, 158) 50%);
+}
+.landing .image{
+    position: relative;
+    left: 60%;
+    top: 0;
+}
+.landing .image img:first-child{
+    width: 550px;
+}
+.landing .image img:nth-child(2){
+    width: 200px;
+    position: absolute;
+    top: -80px;
+    right: 0;
+    width: 600px;
+}
+@media screen and (max-width:1124px) {
+    .landing .text{
+        left: -350px;
+    }
+}
+@media screen and (max-width:992px) {
+    .landing .text{
+        margin-top: 80px;
+        left: 0;
+        width: 95%;
+        margin-inline: auto;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .landing .image{
+        margin-block: 55px;
+        left: 0;
+    }
+}
+/* ~ why */
+section.why{
+    background-color: #F3F4F6;
+}
+section.why header p{
+    color: var(--font-color-sec);
+    width: 50%;
+}
+section.why .causes div div img{
+    margin-block: 10px;
+    padding-block: 15px;
+}
+section.why .causes div div p{
+    padding-block: 15px;
+    color: var(--font-color-sec);
+}
+@media screen and (max-width:992px) {
+    section.why header p{
+        width: 80%;
+        margin-inline: auto;
+    }
+}
+/* ~ latest */
+.latest{
+    background-color: #FAFAFA;
+}
+.latest h2{
+    font-weight: 400;
+    font-size: 32px;
+}
+.latest .row .cards{
+    
+    overflow: hidden;
+}
+.latest .row .cards .container{
+    background-color: white;
+    border-radius: 12px;
+    -webkit-border-radius: 12px;
+    -moz-border-radius: 12px;
+    -ms-border-radius: 12px;
+    -o-border-radius: 12px;
+}
+.latest .row .cards .image{
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    overflow: hidden;
+    height: 180px;
+    width: 100%;
+}
+.latest .row .cards .container p:first-of-type{
+    color: var(--font-color-sec);
+    font-size: 13px;
+    font-weight: 500;
+}
+.latest .row .cards .container h3{
+    font-size: 18px;
+}
+.latest .row .cards .container p:nth-of-type(2){
+    color: var(--font-color-sec);
+    font-size: 16px;
+}
+footer{
+    background-color: #2D314D;
+}
+footer .left ul.icon {
+    padding: 20px 30px;
+}
+footer .left ul.icon li i{
+    font-size: 26px;
+    color: white;
+}
+footer button{
+    border-color: transparent;
+    background: linear-gradient(21deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%);
+}
+footer button:hover{
+    background: linear-gradient(20deg, rgb(53, 152, 192) 0%, rgb(103, 235, 158) 50%);
+}
+footer .container ul li {
+    cursor: pointer;
+}
+footer .container .left .container{
+    gap: 80px;
+}
+footer .container .right p{
+    color: var(--font-color-sec);
+}
+.attribution{
+    background-color: #2D314D;
+}
